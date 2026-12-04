@@ -1,5 +1,4 @@
--- Варіант 10. Приймальна комісія ВУЗА
--- SQL-скрипт для SQLite: створення та заповнення реляційної БД.
+--Варіант 10
 PRAGMA foreign_keys = ON;
 
 DROP VIEW IF EXISTS vw_application_overview;
